@@ -34,8 +34,16 @@ An AI-powered web application that detects rose leaf diseases using deep learnin
 - Disease risk prediction.
 - Treatment and prevention recommendations.
 
-**Technologies Used:**
-Python | Flask | TensorFlow | Keras | OpenCV | HTML | CSS | JavaScript
+### 🛠️ Technologies I Have Used
+
+- Python
+- Flask
+- TensorFlow
+- Keras
+- OpenCV
+- HTML
+- CSS
+- JavaScript
 
 🔗 **[View Project on GitHub](https://github.com/rathanshetty2005/RoseCare-AI)**
 
